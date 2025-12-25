@@ -1,0 +1,22 @@
+GET http://localhost:3000/todos/71
+
+POST http://localhost:3000/todos/
+Content-type:application/json
+{
+ "id": 71,
+ "todo": "herfrfllo",
+ "priority": "HIGH",
+ "status": "TO DO",
+ "category": "WORK",
+ "dueDate": "2021-11-23"
+}
+
+DELETE http://localhost:3000/todos/9
+
+PUT http://localhost:3000/todos/8
+Content-type:application/json
+{ "category": "WORK" }
+
+GET http://localhost:3000/todos/?category=LEARNING&priority=HIGH
+
+GET http://localhost:3000/agenda/?date=2021-02-12
